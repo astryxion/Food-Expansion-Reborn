@@ -1,0 +1,8 @@
+accessWidener v2 official
+accessible class net/minecraft/world/item/CreativeModeTab$Output
+accessible method net/minecraft/world/item/CreativeModeTab$Output accept (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/CreativeModeTab$TabVisibility;)V
+accessible method net/minecraft/world/item/CreativeModeTab$Output accept (Lnet/minecraft/world/item/ItemStack;)V
+accessible method net/minecraft/world/item/CreativeModeTab$Output accept (Lnet/minecraft/world/level/ItemLike;Lnet/minecraft/world/item/CreativeModeTab$TabVisibility;)V
+accessible method net/minecraft/world/item/CreativeModeTab$Output accept (Lnet/minecraft/world/level/ItemLike;)V
+accessible class net/minecraft/core/component/DataComponentMap$Builder
+accessible method net/minecraft/core/component/DataComponentMap$Builder set (Lnet/minecraft/core/component/DataComponentType;Ljava/lang/Object;)Lnet/minecraft/core/component/DataComponentMap$Builder;

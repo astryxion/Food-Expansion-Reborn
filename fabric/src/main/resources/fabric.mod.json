@@ -1,0 +1,36 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "contributors": [
+        "${credits}"
+    ],
+    "contact": {
+        "homepage": "https://github.com/astryxion/Food-Expansion-Reborn",
+        "sources": "https://github.com/astryxion/Food-Expansion-Reborn",
+        "issues": "https://github.com/astryxion/Food-Expansion-Reborn/issues"
+    },
+    "license": "${license}",
+    "icon": "assets/foodexpansion/icon.png",
+    "accessWidener": "foodexpansion.accesswidener",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "lellson.foodexpansion.FoodExpansion"
+        ]
+    },
+    "mixins": [
+        "foodexpansion.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "minecraft": ">=26.4",
+        "java": ">=${java_version}",
+        "fabric-api": "*"
+    }
+}

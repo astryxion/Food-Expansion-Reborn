@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": {
+            "text": "foodexpansion resources"
+        },
+        "min_format": 104,
+        "max_format": 104
+    }
+}
